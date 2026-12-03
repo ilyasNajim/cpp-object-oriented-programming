@@ -1,62 +1,65 @@
-\# C++ Object-Oriented Programming
+# C++ Object-Oriented Programming
 
+![Language](https://img.shields.io/badge/language-C%2B%2B-00599C)
+![Paradigm](https://img.shields.io/badge/paradigm-OOP-informational)
 
+A collection of practical C++ exercises designed to build a solid understanding of Object-Oriented Programming (OOP), from class design to object relationships and memory management.
 
-A collection of practical C++ exercises focused on learning and mastering Object-Oriented Programming (OOP).
+## Overview
 
+This repository applies core OOP concepts to concrete problems. Its goal is to strengthen C++ programming skills and improve problem-solving through hands-on practice.
 
+## Concepts Covered
 
-\## 📚 Topics Covered
+| Concept | Focus |
+|---|---|
+| Classes and Objects | Modeling entities with attributes and behavior |
+| Encapsulation | Protecting data and controlling access to it |
+| Constructors and Destructors | Managing the object lifecycle |
+| Copy Constructors | Controlling how objects are duplicated |
+| References | Accessing objects without copying them |
+| Composition and Aggregation | Building objects from, or linking them to, other objects |
+| Dynamic Memory Management | Allocating and releasing memory with `new` and `delete` |
+| Object Relationships | Designing how classes interact |
 
+## Exercise: Enterprise Project Management
 
+A simple management application that models how a company organizes its employees, projects, and departments.
 
-\- Classes and Objects
+| Class | Responsibility |
+|---|---|
+| `Employe` | Manages employee information and salaries |
+| `Projet` | Manages projects, budgets, and project managers |
+| `Departement` | Manages departments and their main projects |
 
-\- Encapsulation
+### Class Relationships
 
-\- Constructors and Destructors
+```mermaid
+classDiagram
+    direction LR
+    Departement --> Projet : main project
+    Projet --> Employe : project manager
+```
 
-\- Copy Constructors
+## Getting Started
 
-\- References
+### Prerequisites
 
-\- Composition and Aggregation
+- A C++ compiler such as [GCC](https://gcc.gnu.org/) or [Clang](https://clang.llvm.org/)
+- [Git](https://git-scm.com/)
 
-\- Dynamic Memory Management (`new` and `delete`)
+### Installation
 
-\- Object Relationships
+```bash
+git clone https://github.com/<your-username>/<your-repository>.git
+cd <your-repository>
+```
 
+### Build and Run
 
+From the folder containing the exercise's source files:
 
-\## 🏢 Exercise: Enterprise Project Management
-
-
-
-This exercise implements a simple enterprise management application using three classes:
-
-
-
-\- \*\*Employe:\*\* Manages employee information and salaries.
-
-\- \*\*Projet:\*\* Manages projects, budgets, and project managers.
-
-\- \*\*Departement:\*\* Manages departments and their main projects.
-
-
-
-\## 🛠️ Technologies
-
-
-
-\- C++
-
-\- Object-Oriented Programming (OOP)
-
-
-
-\## 🎯 Purpose
-
-
-
-The goal of this repository is to practice C++ programming concepts and improve problem-solving skills through practical exercises.
-
+```bash
+g++ -std=c++17 -Wall -Wextra *.cpp -o app
+./app
+```
